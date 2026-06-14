@@ -1,0 +1,10 @@
+
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+earthengine-api
+geopandas
+plotly
+prophet
